@@ -1,0 +1,106 @@
+{
+  "kit": "affiliate-manager-kit",
+  "version": "1.0.0",
+  "files": {
+    "BUILD-PROMPT.md": {
+      "sha256": "f6cade74a49b3d1afb229d80e850004955d886d9e9ccf29b959b35b7030337df",
+      "bytes": 8211
+    },
+    "EXECUTOR.md": {
+      "sha256": "10b3a46004c81eec9e5e2f1233d4be923ecf8c7fb534d3f8741d3c1ba6db42fa",
+      "bytes": 2302
+    },
+    "KEYS.md": {
+      "sha256": "b8ac54e362fe63de2497cdf02278c20831f0bc0c6f7b3aa82754c4e2d0b17846",
+      "bytes": 2266
+    },
+    "README.md": {
+      "sha256": "deaabfa97df9fb1abd5f3b453a80ba982325bcdd004cc02e42315b2819dee3cc",
+      "bytes": 2338
+    },
+    "SCHEMA.md": {
+      "sha256": "1086e2eabcadf9edee3f07c9e46c8f4f10acdeef27b365231c9e0f41b80a40c0",
+      "bytes": 5477
+    },
+    "screenshots/README.md": {
+      "sha256": "645bb9e84de3b480b6410fb8c906add2e59ebdd7d792e65dd0bd286dca5a0d86",
+      "bytes": 272
+    },
+    "skills/affiliate-content/SKILL.md": {
+      "sha256": "6eed4ac4731d6c8f910c0ecf7c9520729659fc37b5987dc4caa149efb8838e50",
+      "bytes": 5605
+    },
+    "skills/affiliate-content/skill.yaml": {
+      "sha256": "3cf0dd313e2c88a15c625c96855b10fc8d19a16b1a48c06deca5f79a455b2a03",
+      "bytes": 385
+    },
+    "skills/design-engine/SKILL.md": {
+      "sha256": "815adf5b1b07629a49189db38f6b05864298f846c879a326eca70f8049943fdd",
+      "bytes": 4215
+    },
+    "skills/gpt-researcher/SKILL.md": {
+      "sha256": "c56bcfa461b9354e27fb283ab80603fd46835f412b11d280b6fa56baeed1e171",
+      "bytes": 8664
+    },
+    "skills/plunder-and-riffle/SKILL.md": {
+      "sha256": "e3b8dd1e69a93952bff0b436ae6ce84128ee03238650f444070a263dee946cde",
+      "bytes": 8890
+    },
+    "skills/referrals/SKILL.md": {
+      "sha256": "788d7a6f70142e069afe00bfc345cce6965e3e91d7aca0192b080552891aa523",
+      "bytes": 10063
+    },
+    "skills/referrals/evals/evals.json": {
+      "sha256": "5148d0e25787ed7b2305b3f356ebf4c329181933696d1085a3f53f3b32b0e766",
+      "bytes": 14925
+    },
+    "skills/referrals/references/affiliate-operations.md": {
+      "sha256": "fc045ff9c7eba29b13219d56d28fb15c8240439acf2df7e7a6205836948513a0",
+      "bytes": 7098
+    },
+    "skills/referrals/references/affiliate-programs.md": {
+      "sha256": "b6fe63ca69462d28b7be74f4f5f4f237d2c9f72179dc5d3ef80f8fab37fccce7",
+      "bytes": 4484
+    },
+    "skills/referrals/references/program-examples.md": {
+      "sha256": "3ba131b1d6f77c115134a6d56bbf10709fe4822f65b6a3446605cadeebc6b107",
+      "bytes": 5935
+    },
+    "skills/referrals/references/review-platform-rules.md": {
+      "sha256": "9c537eaf4be1799d58f1c563fc660f1b4303c89feded6b2eda304c4ff2c0cb01",
+      "bytes": 4533
+    },
+    "skills/referrals/references/review-program-operations.md": {
+      "sha256": "9ca87ad31a59da14f525c273f2c3df90d47fedec7e38d7689529f6ea8e445192",
+      "bytes": 4383
+    },
+    "skills/referrals/references/review-programs.md": {
+      "sha256": "b5e3783f12da945bafd88c135e1ccebbf1cfb578715b02c0cf73b50af00aa645",
+      "bytes": 9618
+    },
+    "skills/referrals/references/viral-mechanisms.md": {
+      "sha256": "04224240fae94bcf9bc64c7d8cac507bdd570049144e4df33946ac4ae8a483e4",
+      "bytes": 6057
+    },
+    "skills/replicate-space/SKILL.md": {
+      "sha256": "b9f43d86d52c4505a426dd56856964d4da37cccad9e2a2367f4b453123ff1746",
+      "bytes": 15283
+    },
+    "skills/replicate-space/skill.yaml": {
+      "sha256": "ee1d4f4eca74ef6c3a0faf12d9203e8a09e7644fc8b366b6857348b738f3ba79",
+      "bytes": 282
+    },
+    "skills/space_build_brief/.write-lock": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "skills/space_build_brief/SKILL.md": {
+      "sha256": "43d3ed99c23cf23f05692287b94dc5a3e67c9b2f1b75df654dd27bebc8a905ab",
+      "bytes": 4462
+    },
+    "skills/space_build_brief/skill.yaml": {
+      "sha256": "c0bcc18a2340b24c3881ed4bcbc28a75f579d8508754757105231c9c66257c1b",
+      "bytes": 2032
+    }
+  }
+}

@@ -1,0 +1,11 @@
+# KEYS — Affiliate Manager (names and routes only, NEVER values)
+
+Every value enters only through the new owner's own secure entry / connect flow — never chat, never a file, never inside the Space. The Space holds no keys; the owner's agent executes through its own connectors via queue + write-back.
+
+| Registry # | Service | Required? | Used for in THIS Space | Where the owner gets their own | Start cost | Verification |
+|---|---|---|---|---|---|---|
+| 1 | Muse account + Plunder & Riffle (P&R) MCP key / bridge | Required | The vault lives on the member record: link writes via the bridge tools (`save_my_offer` / `save_affiliate_link` / `list_my_offers`); the Space is the state + queue surface and the owner's Muse drains its jobs through this bridge | Join via Whop (Plunder & Riffle) -> connect in their Muse app -> key issued to their member account | 100 free credits/mo; packs $0.01/credit (house record, Unverified today) | `list_my_offers` returns their saved links |
+| 2 | Thanks.io account + API key | Optional — only the quiz campaign lane | The Thanks.io quiz campaign lane only: campaign runs prepare DRAFT outreach around the owner's Thanks.io offer; nothing is ever sent. The key is created in the dashboard under Settings → API and MCP Access, with **Allow MCP access** turned on (a key without that switch is refused by the MCP server). Trying it starts with the free $10 trial (the member's own account fact — the exact mail cost of any batch settles at the preview total on their account). | Sign up at thanks.io — through the owner's own saved Thanks.io link on their P&R record where one exists (resolved via `list_my_offers`, never printed in this kit and never pasted into any prompt); the member does every password and payment step with their own hands | Free $10 trial to start; usage-based after (member's own account fact) | `get-account-info` on the thanks.io MCP returns the member's account (plan, test mode, balance) |
+| — | Whop (no separate key) | No separate key | The owner's affiliate identity resolves from their P&R record; there is no Whop key for this Space to hold or ask for | — | — | The owner's saved Whop link / code reads back via `list_my_offers` |
+
+Rows NOT used by this Space are not listed.

@@ -1,0 +1,5 @@
+name: affiliate_content
+title: Affiliate Content — one-command pipeline
+description: Run one affiliate offer through the full content pipeline on Dave's stack: desk research -> 10 compliance-safe angles -> 3 scripts + production prompts -> bridge page on our infra -> Upload-Post pack stopped at Dave's approval gate -> weekly stats loop.
+category: Marketing
+include_in_prompt: true
