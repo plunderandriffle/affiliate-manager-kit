@@ -1,5 +1,7 @@
 # Affiliate Manager — Replication Kit v1.0.0
 
+> **See the build first:** open and view every image in `screenshots/` (captions in `screenshots/README.md`) BEFORE building, and match your finished build against them view by view (desktop + mobile home).
+
 Rebuilds the **Affiliate Manager** Space in a new owner's Muse, on their own keys, with no private data from the original.
 
 **What the Space does:** the owner's affiliate link vault. It holds every program in the P&R catalog, the links the owner saved for them, the owner's additional links, partner pages, and the Thanks.io quiz campaign lane whose quiz links carry the owner's own P&R refCode. The Space is the state + queue surface: the owner reads vault state, queues sync jobs (pull / push / remove / signup) and campaign runs, and reads jobs back. Link writes themselves stay on the P&R MCP bridge tools (`save_my_offer` / `save_affiliate_link` / `list_my_offers`) — the Space never writes a link directly to the member record. Campaign runs prepare DRAFT outreach only; nothing is ever sent. Every gateway run is free, and the Space's entitlement is free.
@@ -10,4 +12,4 @@ Rebuilds the **Affiliate Manager** Space in a new owner's Muse, on their own key
 
 Files: README.md (this) · BUILD-PROMPT.md (paste-ready, Onboarding Audit first) · KEYS.md · SCHEMA.md · EXECUTOR.md · skills/ (5 bundled core skills + 2 bundled supporting skills) · MANIFEST.json
 
-Status / honesty: kit assembled locally 2026-12-09. Screenshots are NOT in v1.0.0 — owed before any kit publication (a kit with no screenshots is not done for publishing). No git repo, kit page, Whop product, or public share has been created by this kit itself — those are separate owner-approved steps after an independent Second Check. No house executor cron exists for this Space; the executor model in this kit is the owner-Muse drain loop defined in `EXECUTOR.md`.
+Status / honesty: kit assembled locally 2026-12-09. Screenshots of the live Space (desktop + mobile Overview, 2026-12-05) are in `screenshots/`, captioned in `screenshots/README.md` — view them FIRST and match the build against them. No git repo, kit page, Whop product, or public share has been created by this kit itself — those are separate owner-approved steps after an independent Second Check. No house executor cron exists for this Space; the executor model in this kit is the owner-Muse drain loop defined in `EXECUTOR.md`.

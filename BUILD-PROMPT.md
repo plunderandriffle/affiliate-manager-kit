@@ -1,5 +1,7 @@
 # BUILD-PROMPT — Affiliate Manager
 
+> **See the build first:** open and view every image in `screenshots/` (captions in `screenshots/README.md`) BEFORE building, and match your finished build against them view by view (desktop + mobile home).
+
 **Kit version 1.0.0 · For the receiving agent. Paste this whole file as the build prompt; run Step 0 + Step 1 first, in order, before any build step.**
 
 You are building a copy of the **Affiliate Manager** for its new owner, in their Muse, on their account. The kit's files are your spec: `SCHEMA.md`, `EXECUTOR.md`, `KEYS.md`, `skills/` (bundled core skills — install them first), `README.md` (what the Space does, the state + queue model, and the drafts-only rule).

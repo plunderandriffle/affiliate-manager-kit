@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "files": {
     "BUILD-PROMPT.md": {
-      "sha256": "f6cade74a49b3d1afb229d80e850004955d886d9e9ccf29b959b35b7030337df",
-      "bytes": 8211
+      "sha256": "d05d285f0b3d10389540636a354592782f976451e5ad3373a9f88d7bc70438cf",
+      "bytes": 8419
     },
     "EXECUTOR.md": {
       "sha256": "10b3a46004c81eec9e5e2f1233d4be923ecf8c7fb534d3f8741d3c1ba6db42fa",
@@ -15,16 +15,24 @@
       "bytes": 2266
     },
     "README.md": {
-      "sha256": "deaabfa97df9fb1abd5f3b453a80ba982325bcdd004cc02e42315b2819dee3cc",
-      "bytes": 2338
+      "sha256": "6b96caefcdf0e7a52591ca0e42c2a6b0914a66b4da768008bb9296152963d53e",
+      "bytes": 2608
     },
     "SCHEMA.md": {
       "sha256": "1086e2eabcadf9edee3f07c9e46c8f4f10acdeef27b365231c9e0f41b80a40c0",
       "bytes": 5477
     },
+    "screenshots/01-home.png": {
+      "sha256": "3c756aa24c58f46359039b2bc24f9573f646f7679be1987fc2e170b32fb83819",
+      "bytes": 139277
+    },
+    "screenshots/03-mobile-home.png": {
+      "sha256": "9e90e0b8c203faae3d510c1ba06da55b9ce7263aa88eb1bb3b438931ca820095",
+      "bytes": 303055
+    },
     "screenshots/README.md": {
-      "sha256": "645bb9e84de3b480b6410fb8c906add2e59ebdd7d792e65dd0bd286dca5a0d86",
-      "bytes": 272
+      "sha256": "89439752898419bddadb5ebab3c96d17a03e55d6a27a4f4a3a6ca1f0fabe04a9",
+      "bytes": 1063
     },
     "skills/affiliate-content/SKILL.md": {
       "sha256": "6eed4ac4731d6c8f910c0ecf7c9520729659fc37b5987dc4caa149efb8838e50",
